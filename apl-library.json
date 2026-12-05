@@ -1,0 +1,20 @@
+{
+  "name": "lammps",
+  "package": "lammps",
+  "version": "1.0.0",
+  "title": "مكتبة lammps — مكتبة lammps للغة APL للغة APL",
+  "description": "مكتبة lammps للغة APL. كلمات عربية للغة APL تلف حزمة lammps.",
+  "entry": "lammps_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lammps"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lammps"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lammps"
+}

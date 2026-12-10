@@ -3,7 +3,7 @@
  "package": "lammps",
  "version": "1.0.0",
  "title": "مكتبة lammps للغة APL",
- "description": "مكتبة lammps للغة APL. كلمات عربية للغة APL تلف حزمة lammps.",
+ "description": "محاكاة الديناميكا الجزيئية بـ LAMMPS بأسماء عربية: قوائم الجيران وقراءتها.",
  "entry": "lammps_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
